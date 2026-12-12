@@ -1,0 +1,11 @@
+method,budget,detected_families,detected_engine_family_pairs,family_N,engine_family_N
+direct,32,"common_omit,repeat,skip,snapshot_leak,snapshot_lie,truncate",12,6,12
+direct,96,"common_omit,repeat,skip,snapshot_leak,snapshot_lie,truncate",12,6,12
+retry,32,"snapshot_leak,truncate",4,6,12
+retry,96,"common_omit,repeat,skip,snapshot_leak,snapshot_lie,truncate",10,6,12
+guard,32,"repeat,skip,snapshot_leak,snapshot_lie,truncate",10,6,12
+guard,96,"repeat,skip,snapshot_leak,snapshot_lie,truncate",10,6,12
+abstain,32,"repeat,skip,snapshot_leak,snapshot_lie,truncate",10,6,12
+abstain,96,"repeat,skip,snapshot_leak,snapshot_lie,truncate",10,6,12
+frozen,32,"repeat,skip,truncate",6,6,12
+frozen,96,"repeat,skip,truncate",6,6,12

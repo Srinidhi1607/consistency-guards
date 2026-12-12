@@ -1,0 +1,22 @@
+{
+  "dataset": "data\\pilot_keepalive",
+  "checks": "all rows, all pages recomputed; no human review",
+  "counts": {
+    "groups": 4774,
+    "runs": 780,
+    "requests": 42240
+  },
+  "counterexamples": {
+    "correct_static": "900001-offset-version-none-correct-32-direct",
+    "genuine_skip": "900001-offset-version-none-skip-32-guard",
+    "missed_common_omission": "900001-offset-version-none-common_omit-32-retry",
+    "legitimate_live_change": "900001-offset-version-burst-correct-32-direct",
+    "snapshot_truthful": "900001-offset-snapshot-burst-snapshot_leak-32-guard",
+    "snapshot_lie": "900001-offset-snapshot-burst-snapshot_lie-32-guard"
+  },
+  "data_sha256": {
+    "environment.json": "736f68e48c021200957d5c0e4a3edd2fc1073c35c33623ea7113caf078afa982",
+    "runs.jsonl": "50765513b90212015c4c1c13b261b27d3c1cd7bd98ae1b15a1f906bd2fb2ceb4",
+    "traces.jsonl.gz": "e79b99881d3c60216a49dcf4f03a285db3df72c409bbaedfad2afee55127195a"
+  }
+}

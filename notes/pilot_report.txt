@@ -1,0 +1,7 @@
+Outcome differences 0
+direct false alarms 5 correct N 14 detected 54 faulty N 64 median requests 96.0
+retry false alarms 1 correct N 14 detected 46 faulty N 64 median requests 96.0
+guard false alarms 0 correct N 14 detected 37 faulty N 64 median requests 96.0
+abstain false alarms 0 correct N 14 detected 19 faulty N 64 median requests 0.0
+frozen false alarms 0 correct N 14 detected 42 faulty N 64 median requests 96.0
+reasons Counter({'equality': 1704, 'equal': 1204, 'budget': 562, 'duplicate': 531, 'snapshot_contract': 342, 'unconfirmed_retry': 171, 'changed_collection_version': 140, 'unknown_shared_view': 120})

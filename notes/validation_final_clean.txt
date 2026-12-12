@@ -1,0 +1,20 @@
+test_aba_monotonic_evidence (test_validation.Validation.test_aba_monotonic_evidence) ... ok
+test_budget_is_inconclusive (test_validation.Validation.test_budget_is_inconclusive) ... ok
+test_common_omission_is_blind_spot (test_validation.Validation.test_common_omission_is_blind_spot) ... ok
+test_correct_boundaries (test_validation.Validation.test_correct_boundaries) ... ok
+test_correct_snapshot_under_changes (test_validation.Validation.test_correct_snapshot_under_changes) ... ok
+test_genuine_defects (test_validation.Validation.test_genuine_defects) ... ok
+test_guard_and_retry_after_burst (test_validation.Validation.test_guard_and_retry_after_burst) ... ok
+test_http_unsupported_expiry_not_pass (test_validation.Validation.test_http_unsupported_expiry_not_pass) ... ok
+test_known_model_page (test_validation.Validation.test_known_model_page) ... ok
+test_live_drift_false_alarm (test_validation.Validation.test_live_drift_false_alarm) ... ok
+test_live_model_conformance_all_schedules (test_validation.Validation.test_live_model_conformance_all_schedules) ... ok
+test_no_privileged_imports (test_validation.Validation.test_no_privileged_imports) ... ok
+test_snapshot_promises_not_waived (test_validation.Validation.test_snapshot_promises_not_waived) ... ok
+test_transport_and_cycle (test_validation.Validation.test_transport_and_cycle) ... ok
+test_unknown_guard_abstains (test_validation.Validation.test_unknown_guard_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 12.827s
+
+OK

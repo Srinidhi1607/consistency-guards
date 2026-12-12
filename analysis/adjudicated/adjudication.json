@@ -1,0 +1,8 @@
+{
+  "utc": "2026-09-14T07:28:53.895474+00:00",
+  "source": "data\\main\\runs.jsonl",
+  "rows": 15600,
+  "changed_detection_runs": 600,
+  "changed_false_alarm_runs": 1320,
+  "rule": "reported and oracle_violation and oracle_applicable"
+}

@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-09-14T06:54:05.295514+00:00",
+  "kind": "local timestamp, not external preregistration",
+  "source_sha256": {
+    "src/benchmark.py": "d35188225a2162a45103d2bd62cb7d3e5934e5bc85f2ab7326cb4f494a6a1e05",
+    "src/checker.py": "deb6d25712d7106f13d08dc5cb4ff8a77f984ac8a1b2b9b25441490607ad0db3",
+    "src/experiment.py": "afeedfe0d39929d0ac2a0953d34e37f6ee09e3ef3fc7e51ca83b104d0967f7d0",
+    "src/specification.py": "cb2d375d1e9992f8909aad31f9cf0d8557a004c37e0806b4b7e8c8f06bfb1803",
+    "tests/test_validation.py": "38ac8d4a21164b112542c25aa0de8408a98cfb7d9a29a9e2d73a7cbeb1d179d4",
+    "analysis/analyze.py": "fe99c3c4b224405500a1430c5fe2ed48a5c4353f6624e31dd86ecee73dbd950e",
+    "protocol/main_protocol.md": "ce3fbdb1b426ac3a29b96180fde2f083d25e227c695377e8492d0edb3e715b53"
+  },
+  "pilot_datasets": [
+    "data/pilot",
+    "data/pilot_keepalive"
+  ],
+  "main_expected_runs": 15600
+}

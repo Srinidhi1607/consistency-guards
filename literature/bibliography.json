@@ -1,0 +1,226 @@
+[
+  {
+    "number": 1,
+    "key": "segura2018",
+    "title": "Metamorphic Testing of RESTful Web APIs",
+    "authors": [
+      "Sergio Segura",
+      "Jose A. Parejo",
+      "Javier Troya",
+      "Antonio Ruiz-Cortes"
+    ],
+    "year": 2018,
+    "venue": "IEEE Transactions on Software Engineering",
+    "doi": "10.1109/TSE.2017.2764464",
+    "url": "https://doi.org/10.1109/TSE.2017.2764464",
+    "volume": "44",
+    "issue": "11",
+    "pages": "1083-1099",
+    "status": "published",
+    "verification": "publisher-deposited Crossref metadata and original paper or institutional record",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 2,
+    "key": "godefroid2020",
+    "title": "Differential regression testing for REST APIs",
+    "authors": [
+      "Patrice Godefroid",
+      "Daniel Lehmann",
+      "Marina Polishchuk"
+    ],
+    "year": 2020,
+    "venue": "Proceedings of the 29th ACM SIGSOFT International Symposium on Software Testing and Analysis",
+    "doi": "10.1145/3395363.3397374",
+    "url": "https://doi.org/10.1145/3395363.3397374",
+    "volume": null,
+    "issue": null,
+    "pages": "312-323",
+    "status": "published",
+    "verification": "publisher-deposited Crossref metadata and original paper or institutional record",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 3,
+    "key": "khan2026",
+    "title": "Multi-Agent LLM-Based Metamorphic Testing for REST APIs",
+    "authors": [
+      "Shehroz Khan",
+      "Abdullah Mughees",
+      "Gaadha Sudheerbabu",
+      "Tanwir Ahmad",
+      "Dragos Truscan"
+    ],
+    "year": 2026,
+    "venue": "2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)",
+    "doi": "10.1109/COMPSAC69091.2026.00043",
+    "url": "https://doi.org/10.1109/COMPSAC69091.2026.00043",
+    "volume": null,
+    "issue": null,
+    "pages": "251-260",
+    "status": "published",
+    "verification": "publisher-deposited Crossref metadata and original paper or institutional record",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 4,
+    "key": "martinlopez2021",
+    "title": "RESTest: automated black-box testing of RESTful web APIs",
+    "authors": [
+      "Alberto Martin-Lopez",
+      "Sergio Segura",
+      "Antonio Ruiz-Cortés"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 30th ACM SIGSOFT International Symposium on Software Testing and Analysis",
+    "doi": "10.1145/3460319.3469082",
+    "url": "https://doi.org/10.1145/3460319.3469082",
+    "volume": null,
+    "issue": null,
+    "pages": "682-685",
+    "status": "published",
+    "verification": "publisher-deposited Crossref metadata and original paper or institutional record",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 5,
+    "key": "atlidakis2019",
+    "title": "RESTler: Stateful REST API Fuzzing",
+    "authors": [
+      "Vaggelis Atlidakis",
+      "Patrice Godefroid",
+      "Marina Polishchuk"
+    ],
+    "year": 2019,
+    "venue": "2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE)",
+    "doi": "10.1109/ICSE.2019.00083",
+    "url": "https://doi.org/10.1109/ICSE.2019.00083",
+    "volume": null,
+    "issue": null,
+    "pages": "748-758",
+    "status": "published",
+    "verification": "publisher-deposited Crossref metadata and original paper or institutional record",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 6,
+    "key": "golmohammadi2023",
+    "title": "Testing RESTful APIs: A Survey",
+    "authors": [
+      "Amid Golmohammadi",
+      "Man Zhang",
+      "Andrea Arcuri"
+    ],
+    "year": 2023,
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "doi": "10.1145/3617175",
+    "url": "https://doi.org/10.1145/3617175",
+    "volume": "33",
+    "issue": "1",
+    "pages": "1-41",
+    "status": "published",
+    "verification": "publisher-deposited Crossref metadata and original paper or institutional record",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 7,
+    "key": "postgres18",
+    "title": "LIMIT and OFFSET",
+    "authors": [
+      "PostgreSQL Global Development Group"
+    ],
+    "year": 2026,
+    "venue": "Official documentation",
+    "url": "https://www.postgresql.org/docs/18/queries-limit.html",
+    "status": "official technical documentation",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 8,
+    "key": "elastic",
+    "title": "Paginate search results",
+    "authors": [
+      "Elastic"
+    ],
+    "year": 2026,
+    "venue": "Official documentation",
+    "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/paginate-search-results",
+    "status": "official technical documentation",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 9,
+    "key": "rfc9110",
+    "title": "HTTP Semantics RFC 9110",
+    "authors": [
+      "R. Fielding, M. Nottingham and J. Reschke"
+    ],
+    "year": 2022,
+    "venue": "Official documentation",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "status": "official technical documentation",
+    "accessed": "2026-09-14"
+  },
+  {
+    "number": 10,
+    "key": "kubernetes",
+    "title": "Kubernetes API Concepts",
+    "authors": [
+      "Kubernetes"
+    ],
+    "year": 2026,
+    "venue": "Official documentation",
+    "url": "https://kubernetes.io/docs/reference/using-api/api-concepts/",
+    "status": "official technical documentation",
+    "accessed": "2026-09-14"
+  },
+  {
+    "key": "fu2024",
+    "title": "Test Adequacy for Metamorphic Testing: Criteria, Measurement, and Implication",
+    "authors": [
+      "An Fu",
+      "Chang-ai Sun",
+      "Jiaming Zhang",
+      "Huai Liu"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.20692",
+    "doi": "10.48550/arXiv.2412.20692",
+    "status": "preprint version consulted; not counted as separate publication",
+    "accessed": "2026-09-14"
+  },
+  {
+    "key": "sahin2025",
+    "title": "WFC/WFD: Web Fuzzing Commons, Dataset and Guidelines to Support Experimentation in REST API Fuzzing",
+    "authors": [
+      "Omur Sahin",
+      "Man Zhang",
+      "Andrea Arcuri"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.01612",
+    "doi": "10.48550/arXiv.2509.01612",
+    "status": "preprint version consulted; not counted as separate publication",
+    "accessed": "2026-09-14"
+  },
+  {
+    "key": "zhou2016",
+    "title": "Metamorphic Testing for Software Quality Assessment: A Study of Search Engines",
+    "authors": [
+      "Zhi Quan Zhou",
+      "Shaowen Xiang",
+      "Tsong Yueh Chen"
+    ],
+    "year": 2016,
+    "venue": "IEEE Transactions on Software Engineering",
+    "doi": "10.1109/tse.2015.2478001",
+    "url": "https://doi.org/10.1109/tse.2015.2478001",
+    "pages": "264-284",
+    "volume": "42",
+    "issue": "3",
+    "status": "published; repository page-range discrepancy recorded in search log",
+    "accessed": "2026-09-14"
+  }
+]

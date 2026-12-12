@@ -1,0 +1,10 @@
+test_abstention_is_not_a_pass (test_reporting.Reporting.test_abstention_is_not_a_pass) ... ok
+test_applicable_snapshot_obligation_retains_credit (test_reporting.Reporting.test_applicable_snapshot_obligation_retains_credit) ... ok
+test_report_denominator (test_reporting.Reporting.test_report_denominator) ... ok
+test_seed_cluster_effect (test_reporting.Reporting.test_seed_cluster_effect) ... ok
+test_unrelated_fault_does_not_validate_inapplicable_report (test_reporting.Reporting.test_unrelated_fault_does_not_validate_inapplicable_report) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.134s
+
+OK
